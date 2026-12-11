@@ -1,0 +1,5 @@
+{
+  "name": "claude-beige",
+  "owner": { "name": "razbox99" },
+  "plugins": [{ "name": "beige", "source": "./" }]
+}
